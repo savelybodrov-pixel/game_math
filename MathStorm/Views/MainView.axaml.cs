@@ -2,7 +2,6 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Layout;
-using Avalonia.Markup.Xaml;
 using Avalonia.Media;
 using MathStorm.Core;
 
@@ -25,7 +24,6 @@ public partial class MainView : UserControl
         ShowHome();
     }
 
-    private void InitializeComponent() => AvaloniaXamlLoader.Load(this);
     private void Reset(string subtitle)
     {
         PageContent.Children.Clear();
