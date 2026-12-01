@@ -1,0 +1,28 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MathStorm.Views.MainView"
+             Background="#0B1020">
+  <Grid RowDefinitions="Auto,*,Auto" MaxWidth="620" HorizontalAlignment="Stretch">
+    <Border Grid.Row="0" Padding="24,24,24,15">
+      <Grid ColumnDefinitions="*,Auto">
+        <StackPanel Spacing="3">
+          <TextBlock Text="MATHSTORM" Foreground="#A78BFA" FontWeight="Bold" FontSize="14" />
+          <TextBlock x:Name="PageSubtitle" Text="ТРЕНАЖЁР МЫШЛЕНИЯ" Foreground="#93A3BA" FontSize="11" />
+        </StackPanel>
+        <Border Grid.Column="1" Background="#232D47" CornerRadius="20" Padding="11,7">
+          <TextBlock Text="✦  МАТЕМАТИКА" Foreground="#DDD6FE" FontSize="10" FontWeight="Bold" />
+        </Border>
+      </Grid>
+    </Border>
+    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+      <StackPanel x:Name="PageContent" Margin="24,10,24,22" Spacing="14" />
+    </ScrollViewer>
+    <Border Grid.Row="2" Background="#131C30" Padding="12,10,12,16">
+      <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+        <Button Grid.Column="0" x:Name="HomeTab" Content="⌂  Главная" Classes="secondary" Click="HomeClick" />
+        <Button Grid.Column="1" x:Name="TopicsTab" Content="◈  Темы" Classes="secondary" Click="TopicsClick" />
+        <Button Grid.Column="2" x:Name="TheoryTab" Content="▤  Теория" Classes="secondary" Click="TheoryClick" />
+      </Grid>
+    </Border>
+  </Grid>
+</UserControl>
